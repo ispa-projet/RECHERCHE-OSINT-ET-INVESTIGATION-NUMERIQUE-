@@ -1,0 +1,2 @@
+﻿- Hypothèses vérifiées :
+- Hypothèses à confirmer :
